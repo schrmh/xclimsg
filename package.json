@@ -24,6 +24,14 @@
     "url": "https://github.com/sidorares/xclimsg/issues"
   },
   "homepage": "https://github.com/sidorares/xclimsg",
+  "pkg": {
+    "assets": [
+      "node_modules/x11/**/*"
+    ],
+    "scripts": [
+      "node_modules/x11/lib/ext/**/*.js"
+    ]
+  },
   "dependencies": {
     "commander": "^2.6.0",
     "x11": "^1.0.3"
